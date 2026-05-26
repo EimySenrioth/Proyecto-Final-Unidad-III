@@ -1,0 +1,41 @@
+# ====================================================================
+# Git Ignore - RemoteControlApp (Java Project)
+# ====================================================================
+
+# Compilados de Java (Bytecode)
+/bin/
+*.class
+
+# Empaquetados
+*.jar
+*.war
+*.ear
+
+# Archivos temporales e imágenes generadas
+*.png
+captura_remota.png
+
+# Configuraciones de Entornos de Desarrollo (IDEs)
+# VS Code
+.vscode/
+*.code-workspace
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbproject/jdk.xml
+/nbproject/netbeans-targets.xml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# Archivos de registro / Logs
+*.log
